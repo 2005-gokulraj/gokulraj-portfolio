@@ -1,5 +1,7 @@
 # 🌐 Gokulraj B – Personal Portfolio
 
+link : https://2005-gokulraj.github.io/gokulraj-portfolio/
+
 A modern, responsive, and fast personal portfolio website built using **HTML, CSS, and JavaScript**.
 
 This portfolio showcases my skills, projects, education, experience, and professional interests in **Data Analytics** and **Software Development**.
